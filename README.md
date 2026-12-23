@@ -1,6 +1,6 @@
-# Reclaim foreign dividend tax: a skill for Claude
+# Reclaim foreign dividend tax: a skill for Claude and ChatGPT
 
-Foreign countries often withhold more tax on a dividend than their tax treaty allows. This skill helps a private investor get the excess back. Describe a dividend, and Claude works out how much can be reclaimed and by when, says which form and proof the tax office wants and where to send it, and writes the letter to your broker.
+Foreign countries often withhold more tax on a dividend than their tax treaty allows. This skill helps a private investor get the excess back. Describe a dividend, and the assistant works out how much can be reclaimed and by when, says which form and proof the tax office wants and where to send it, and writes the letter to your broker.
 
 **For whom:** individuals with ordinary shares in a private account, living in the Netherlands, Belgium, Germany or the United States.
 
@@ -17,6 +17,8 @@ Foreign countries often withhold more tax on a dividend than their tax treaty al
 
 ## Install
 
+**Claude in the browser or the app:** download [taxodian-dividend-tax-reclaim.zip](https://github.com/Codeerfabriek/taxodian-dividend-tax-reclaim/releases/latest/download/taxodian-dividend-tax-reclaim.zip) and leave it zipped. In Claude, open Customize, then Skills, choose + and Upload a skill, and pick the file.
+
 **Claude Code**
 
 ```
@@ -24,7 +26,11 @@ claude plugin marketplace add Codeerfabriek/taxodian-dividend-tax-reclaim
 claude plugin install taxodian-dividend-tax-reclaim@taxodian
 ```
 
-**Claude in the browser or the app:** download [taxodian-dividend-tax-reclaim.zip](https://github.com/Codeerfabriek/taxodian-dividend-tax-reclaim/releases/latest/download/taxodian-dividend-tax-reclaim.zip) and leave it zipped. In Claude, open Customize, then Skills, choose + and Upload a skill, and pick the file.
+**ChatGPT on the web:** download [taxodian-dividend-tax-reclaim-chatgpt.zip](https://github.com/Codeerfabriek/taxodian-dividend-tax-reclaim/releases/latest/download/taxodian-dividend-tax-reclaim-chatgpt.zip) and leave it zipped. In ChatGPT, open Plugins, choose Add ZIP file, and pick the file. Not every account shows that option; OpenAI does not say which plans have it.
+
+**ChatGPT Business, Enterprise, Healthcare or Edu:** you can also add the skill alone, with the first ZIP: Plugins, the Skills tab, Add, Upload from your computer. Your administrator can switch this off.
+
+Both ZIP files hold the same skill, to the letter. The one for ChatGPT adds a small description file. The steps for ChatGPT follow OpenAI's help pages as read on 23 December 2026; we have not yet tried them in an account.
 
 ## Try it
 
@@ -36,7 +42,7 @@ claude plugin install taxodian-dividend-tax-reclaim@taxodian
 
 Instructions, one file per pair of countries (54), notes on brokers, and a small Python script that calculates amounts and deadlines from a list. The script reads the list you give it and the rates beside it; it does not use the internet and stores nothing.
 
-**Your data:** the skill has no server, collects nothing and sends nothing to Taxodian. What you type is handled by Claude under Anthropic's terms.
+**Your data:** the skill has no server, collects nothing and sends nothing to Taxodian. What you type is handled by the assistant you use: Claude under Anthropic's terms, ChatGPT under OpenAI's.
 
 ## Licence
 
@@ -46,4 +52,4 @@ Free to use and to pass on unchanged. You may not sell it, publish a changed ver
 
 Found a rule, a form or an address that has changed? Write to info@taxodian.com with the link to the official page.
 
-Taxodian is a product of Legal Reaction B.V. in the Netherlands: https://www.taxodian.com. It also has a free account to keep track of claims. You do not need it to use this skill. This is not a product of Anthropic.
+Taxodian is a product of Legal Reaction B.V. in the Netherlands: https://www.taxodian.com. It also has a free account to keep track of claims. You do not need it to use this skill. Taxodian is not affiliated with Anthropic or OpenAI.
