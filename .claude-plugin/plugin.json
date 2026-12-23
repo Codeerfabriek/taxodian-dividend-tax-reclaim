@@ -1,0 +1,9 @@
+{
+  "name": "taxodian-dividend-tax-reclaim",
+  "displayName": "Taxodian: reclaim foreign dividend tax",
+  "version": "1.0.0",
+  "description": "General information for private investors in the Netherlands, Belgium, Germany and the United States on reclaiming foreign withholding tax on dividends from 14 countries: how much, by when, with which form and proof.",
+  "author": { "name": "Taxodian (Legal Reaction B.V.)", "email": "info@taxodian.com", "url": "https://www.taxodian.com" },
+  "homepage": "https://www.taxodian.com",
+  "license": "SEE LICENSE IN LICENSE"
+}

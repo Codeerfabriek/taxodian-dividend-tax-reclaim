@@ -1,0 +1,49 @@
+# Reclaim foreign dividend tax: a skill for Claude
+
+Foreign countries often withhold more tax on a dividend than their tax treaty allows. This skill helps a private investor get the excess back. Describe a dividend, and Claude works out how much can be reclaimed and by when, says which form and proof the tax office wants and where to send it, and writes the letter to your broker.
+
+**For whom:** individuals with ordinary shares in a private account, living in the Netherlands, Belgium, Germany or the United States.
+
+**Dividends from:** Austria, Belgium, Denmark, Finland, France, Germany, Ireland, Italy, Japan, Norway, Poland, Spain, Sweden and Switzerland.
+
+**Not covered:** companies, funds, retirement accounts, and other countries.
+
+## Read this first
+
+- This is general information, not tax, legal or investment advice. Rules change. Check the tax office's own page before you file; every country file links to it and says when it was read.
+- You check, sign and send the claim yourself. The skill files nothing.
+- The files for residents of Belgium, Germany and the United States have not been read by a second person yet. They say so at the top.
+- Do not put tax numbers or account numbers in the chat. The skill does not need them.
+
+## Install
+
+**Claude Code**
+
+```
+claude plugin marketplace add Codeerfabriek/taxodian-dividend-tax-reclaim
+claude plugin install taxodian-dividend-tax-reclaim@taxodian
+```
+
+**Claude in the browser or the app:** download [taxodian-dividend-tax-reclaim.zip](https://github.com/Codeerfabriek/taxodian-dividend-tax-reclaim/releases/latest/download/taxodian-dividend-tax-reclaim.zip) and leave it zipped. In Claude, open Customize, then Skills, choose + and Upload a skill, and pick the file.
+
+## Try it
+
+- "I live in the Netherlands and received CHF 295 dividend on Nestlé in April 2025, of which CHF 103.25 tax was withheld. What can I get back?"
+- "Here is a list of my foreign dividends from 2023 to 2025. Which ones are still worth reclaiming? I live in Germany."
+- "Write a letter to my broker asking for the proof I need to reclaim Danish dividend tax. I live in Belgium."
+
+## What is inside
+
+Instructions, one file per pair of countries (54), notes on brokers, and a small Python script that calculates amounts and deadlines from a list. The script reads the list you give it and the rates beside it; it does not use the internet and stores nothing.
+
+**Your data:** the skill has no server, collects nothing and sends nothing to Taxodian. What you type is handled by Claude under Anthropic's terms.
+
+## Licence
+
+Free to use and to pass on unchanged. You may not sell it, publish a changed version, or use the country files in a product or service of your own without permission. The full text is in [LICENSE](LICENSE).
+
+## Questions and corrections
+
+Found a rule, a form or an address that has changed? Write to info@taxodian.com with the link to the official page.
+
+Taxodian is a product of Legal Reaction B.V. in the Netherlands: https://www.taxodian.com. It also has a free account to keep track of claims. You do not need it to use this skill. This is not a product of Anthropic.
