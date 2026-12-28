@@ -2,7 +2,7 @@
 
 A tax office refunds on proof from the institution that held the shares: that the dividend was paid to this person and that the tax was withheld. A statement the investor writes about themselves proves nothing.
 
-What is said per broker was read on the broker's own pages on 21 and 22 December 2026. Brokers change pages and prices: give the link, and tell the user to check the price before ordering.
+What is said per broker was read on the broker's own pages on 21 and 22 December 2026, and for Avanza and Nordnet on 27 December 2026. Brokers change pages and prices: give the link, and tell the user to check the price before ordering.
 
 ## In general
 
@@ -52,6 +52,24 @@ Mention the last day to file, so the broker knows the time there is.
 - Scalable Capital: a Swiss tax voucher arrives in the mailbox by itself, about 60 days after the ex-dividend date; no reclaim service.
 - comdirect: a Swiss tax voucher is ordered through the contact form, for a fee.
 - ING, ABN AMRO and Rabobank (Netherlands) offer to reclaim for their own clients above a minimum amount: check that before starting. https://www.ing.nl/particulier/beleggen/service/terugvorderen-bronbelasting , https://www.abnamro.nl/nl/prive/beleggen/tax-services.html , https://www.rabobank.nl/particulieren/service/beleggen/hulp-bij-terugvragen-buitenlandse-bronbelasting
+
+## Brokers used in Sweden, Norway and Denmark
+
+**Avanza** (Sweden)
+- The foreign tax on a dividend is shown in the transaction history when the dividend is booked. The transactions can be exported (Min ekonomi, Transaktioner).
+- The export gives amounts in the account's currency, usually kronor. A claim abroad is made in the currency of the dividend: take the figures from Avanza's statement of the dividend, not from a conversion of your own.
+- Kapitalförsäkring, occupational pension and private pension insurance: Avanza Pension is the registered owner of the shares and claims the foreign tax back itself. The investor makes no claim for those accounts.
+- No page was read on a statement made for a foreign tax office: send the letter.
+- https://www.avanza.se/kundservice.html/1120/vad-ar-utlandsk-kallskatt-och-hur-sker-avrakning-for-den , https://www.avanza.se/kundservice.html/4499/sa-funkar-utlandsk-kallskatt
+
+**Nordnet** (Sweden; also Norway, Denmark and Finland, whose pages were not read)
+- The foreign tax is shown in the transaction history when the dividend is booked.
+- Shares on an ordinary share and fund account or on an ISK: the investor applies for the refund of the excess at the tax office of the source country. Nordnet's page names Denmark and Norway as countries that withhold more than the treaty's 15%.
+- Shares in a kapitalförsäkring: Nordnet's pension company applies for the refund.
+- No page was read on a statement made for a foreign tax office: send the letter.
+- https://www.nordnet.se/faq/skatt-deklaration/deklaration-av-aktie-och-fondkonto-af/vad-ar-utlandsk-kallskatt
+
+For Saxo see Others above. Nothing was read for other Nordic or Swiss banks and brokers: send the letter, which asks for what the tax office wants.
 
 ## Brokers used in the United States
 

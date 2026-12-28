@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "taxodian-dividend-tax-reclaim",
-  "version": "1.0.0",
-  "description": "General information for private investors in the Netherlands, Belgium, Germany and the United States on reclaiming foreign withholding tax on dividends from 14 countries: how much, by when, with which form and proof.",
+  "version": "1.1.0",
+  "description": "General information for private investors in the Netherlands, Belgium, Germany, Denmark, Norway, Sweden, Switzerland and the United States on reclaiming foreign withholding tax on dividends from 14 countries: how much, by when, with which form and proof.",
   "author": { "name": "Taxodian (Legal Reaction B.V.)", "email": "info@taxodian.com", "url": "https://www.taxodian.com" },
   "homepage": "https://www.taxodian.com/en/claude-skill/",
   "repository": "https://github.com/Codeerfabriek/taxodian-dividend-tax-reclaim",
@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "Reclaim foreign dividend tax",
         "shortDescription": "Reclaim dividend tax abroad",
-        "longDescription": "Foreign countries often withhold more tax on a dividend than their tax treaty allows. Describe a dividend and get an estimate of what can be reclaimed, the last day to file, the form and proof the tax office wants, where to send it, and a letter to your broker. For individuals with ordinary shares who live in the Netherlands, Belgium, Germany or the United States, with dividends from 14 countries. General information, not tax advice: check the tax office's own page before you file. By Taxodian; not affiliated with OpenAI.",
+        "longDescription": "Foreign countries often withhold more tax on a dividend than their tax treaty allows. Describe a dividend and get an estimate of what can be reclaimed, the last day to file, the form and proof the tax office wants, where to send it, and a letter to your broker. For individuals with ordinary shares who live in the Netherlands, Belgium, Germany, Denmark, Norway, Sweden, Switzerland or the United States, with dividends from 14 countries. General information, not tax advice: check the tax office's own page before you file. By Taxodian; not affiliated with OpenAI.",
         "developerName": "Taxodian (Legal Reaction B.V.)",
         "category": "Finance",
         "capabilities": ["Estimate what can be reclaimed and by when", "Explain the form, the proof and the steps", "Write the letter to the broker"],
@@ -21,7 +21,7 @@
         "defaultPrompt": [
           "I live in the Netherlands and got CHF 295 from Nestlé; CHF 103.25 was withheld. What can I get back?",
           "Which of my foreign dividends are still worth reclaiming? I live in Germany.",
-          "Write a letter to my broker asking for proof to reclaim Danish dividend tax. I live in Belgium."
+          "Write a letter to my broker asking for proof to reclaim Swiss dividend tax. I live in Sweden."
         ],
         "brandColor": "#5D576B"
       }

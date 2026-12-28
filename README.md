@@ -2,17 +2,17 @@
 
 Foreign countries often withhold more tax on a dividend than their tax treaty allows. This skill helps a private investor get the excess back. Describe a dividend, and the assistant works out how much can be reclaimed and by when, says which form and proof the tax office wants and where to send it, and writes the letter to your broker.
 
-**For whom:** individuals with ordinary shares in a private account, living in the Netherlands, Belgium, Germany or the United States.
+**For whom:** individuals with ordinary shares in a private account, living in the Netherlands, Belgium, Germany, Denmark, Norway, Sweden, Switzerland or the United States.
 
 **Dividends from:** Austria, Belgium, Denmark, Finland, France, Germany, Ireland, Italy, Japan, Norway, Poland, Spain, Sweden and Switzerland.
 
-**Not covered:** companies, funds, retirement accounts, and other countries.
+**Not covered:** companies, funds, retirement accounts, shares held in an insurance (such as a Swedish kapitalförsäkring), and other countries. Where two countries have no tax treaty, such as Denmark and Spain, the skill says so.
 
 ## Read this first
 
 - This is general information, not tax, legal or investment advice. Rules change. Check the tax office's own page before you file; every country file links to it and says when it was read.
 - You check, sign and send the claim yourself. The skill files nothing.
-- The files for residents of Belgium, Germany and the United States have not been read by a second person yet. They say so at the top.
+- Only the files for residents of the Netherlands have been read by a second person. The others say so at the top.
 - Do not put tax numbers or account numbers in the chat. The skill does not need them.
 
 ## Install
@@ -37,10 +37,11 @@ Both ZIP files hold the same skill, to the letter. The one for ChatGPT adds a sm
 - "I live in the Netherlands and received CHF 295 dividend on Nestlé in April 2025, of which CHF 103.25 tax was withheld. What can I get back?"
 - "Here is a list of my foreign dividends from 2023 to 2025. Which ones are still worth reclaiming? I live in Germany."
 - "Write a letter to my broker asking for the proof I need to reclaim Danish dividend tax. I live in Belgium."
+- "I live in Sweden and got CHF 122 from Nestlé at Avanza; CHF 42.70 Swiss tax was withheld. Can I get some of it back?"
 
 ## What is inside
 
-Instructions, one file per pair of countries (54), notes on brokers, and a small Python script that calculates amounts and deadlines from a list. The script reads the list you give it and the rates beside it; it does not use the internet and stores nothing.
+Instructions, one file per pair of countries (105), notes on brokers, and a small Python script that calculates amounts and deadlines from a list. The script reads the list you give it and the rates beside it; it does not use the internet and stores nothing.
 
 **Your data:** the skill has no server, collects nothing and sends nothing to Taxodian. What you type is handled by the assistant you use: Claude under Anthropic's terms, ChatGPT under OpenAI's.
 

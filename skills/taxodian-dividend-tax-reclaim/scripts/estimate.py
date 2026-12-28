@@ -63,8 +63,10 @@ def main() -> int:
         country, currency = row["country"].upper(), row["currency"].upper()
         rate = withheld / gross
         rule = rules.get(country)
-        if rule is None:
+        if rule is None or rule.get("no_treaty"):
             why = "own country, not a foreign tax" if country == options.residence else "country not covered"
+            if rule is not None:
+                why = f"no tax treaty with this country since {rule['since']}: nothing to reclaim under a treaty"
             print(f"{number} | {paid} | {country} | {gross} | {withheld} {currency} | {rate:.2%} | - | - | - | {why}")
             continue
         amount = max(withheld - gross * Decimal(rule["keeps"]), Decimal(0)).quantize(CENT, rounding=ROUND_HALF_UP)

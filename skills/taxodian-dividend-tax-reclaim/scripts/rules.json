@@ -546,5 +546,527 @@
    "read": "2026-12-22",
    "second_reader": false
   }
+ },
+ "DK": {
+  "AT": {
+   "keeps": "0.150000",
+   "normal": "0.275000",
+   "highest": "0.275000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "BE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "CH": {
+   "keeps": "0.150000",
+   "normal": "0.350000",
+   "highest": "0.350000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DE": {
+   "keeps": "0.150000",
+   "normal": "0.263750",
+   "highest": "0.263750",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FI": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FR": {
+   "keeps": "0.128000",
+   "normal": "0.128000",
+   "highest": "0.250000",
+   "years": 2,
+   "from": "end of payment year",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IE": {
+   "keeps": "0.000000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IT": {
+   "keeps": "0.150000",
+   "normal": "0.260000",
+   "highest": "0.260000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "JP": {
+   "keeps": "0.150000",
+   "normal": "0.153150",
+   "highest": "0.153150",
+   "years": 5,
+   "from": "payment date",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "NO": {
+   "keeps": "0.150000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "PL": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "SE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "ES": {
+   "no_treaty": true,
+   "since": "2009-01-01"
+  }
+ },
+ "NO": {
+  "AT": {
+   "keeps": "0.150000",
+   "normal": "0.275000",
+   "highest": "0.275000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "BE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "CH": {
+   "keeps": "0.150000",
+   "normal": "0.350000",
+   "highest": "0.350000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DE": {
+   "keeps": "0.150000",
+   "normal": "0.263750",
+   "highest": "0.263750",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DK": {
+   "keeps": "0.150000",
+   "normal": "0.270000",
+   "highest": "0.270000",
+   "years": 5,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "ES": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FI": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FR": {
+   "keeps": "0.128000",
+   "normal": "0.128000",
+   "highest": "0.250000",
+   "years": 2,
+   "from": "end of payment year",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IE": {
+   "keeps": "0.000000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IT": {
+   "keeps": "0.150000",
+   "normal": "0.260000",
+   "highest": "0.260000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "JP": {
+   "keeps": "0.150000",
+   "normal": "0.153150",
+   "highest": "0.153150",
+   "years": 5,
+   "from": "payment date",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "PL": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "SE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  }
+ },
+ "SE": {
+  "AT": {
+   "keeps": "0.100000",
+   "normal": "0.275000",
+   "highest": "0.275000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "BE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "CH": {
+   "keeps": "0.150000",
+   "normal": "0.350000",
+   "highest": "0.350000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DE": {
+   "keeps": "0.150000",
+   "normal": "0.263750",
+   "highest": "0.263750",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DK": {
+   "keeps": "0.150000",
+   "normal": "0.270000",
+   "highest": "0.270000",
+   "years": 5,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "ES": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FI": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FR": {
+   "keeps": "0.128000",
+   "normal": "0.128000",
+   "highest": "0.250000",
+   "years": 2,
+   "from": "end of payment year",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IE": {
+   "keeps": "0.000000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IT": {
+   "keeps": "0.150000",
+   "normal": "0.260000",
+   "highest": "0.260000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "JP": {
+   "keeps": "0.100000",
+   "normal": "0.153150",
+   "highest": "0.153150",
+   "years": 5,
+   "from": "payment date",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "NO": {
+   "keeps": "0.150000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "PL": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  }
+ },
+ "CH": {
+  "AT": {
+   "keeps": "0.150000",
+   "normal": "0.275000",
+   "highest": "0.275000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "BE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DE": {
+   "keeps": "0.150000",
+   "normal": "0.263750",
+   "highest": "0.263750",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "DK": {
+   "keeps": "0.150000",
+   "normal": "0.270000",
+   "highest": "0.270000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "ES": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FI": {
+   "keeps": "0.100000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "FR": {
+   "keeps": "0.128000",
+   "normal": "0.128000",
+   "highest": "0.250000",
+   "years": 2,
+   "from": "end of payment year",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IE": {
+   "keeps": "0.000000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 4,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "IT": {
+   "keeps": "0.150000",
+   "normal": "0.260000",
+   "highest": "0.260000",
+   "years": 4,
+   "from": "payment date",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "JP": {
+   "keeps": "0.100000",
+   "normal": "0.153150",
+   "highest": "0.153150",
+   "years": 5,
+   "from": "payment date",
+   "route": "custodian_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "NO": {
+   "keeps": "0.150000",
+   "normal": "0.250000",
+   "highest": "0.250000",
+   "years": 3,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "PL": {
+   "keeps": "0.150000",
+   "normal": "0.190000",
+   "highest": "0.190000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  },
+  "SE": {
+   "keeps": "0.150000",
+   "normal": "0.300000",
+   "highest": "0.300000",
+   "years": 5,
+   "from": "end of payment year",
+   "route": "direct_refund",
+   "read": "2026-12-27",
+   "second_reader": false
+  }
  }
 }
