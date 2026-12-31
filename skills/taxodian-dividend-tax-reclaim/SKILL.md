@@ -5,7 +5,7 @@ description: Helps a private investor living in the Netherlands, Belgium, German
 
 # Reclaiming foreign dividend tax
 
-Version of 28 December 2026. A newer one may be at https://www.taxodian.com/en/claude-skill/.
+Version of 31 December 2026. A newer one may be at https://www.taxodian.com/en/claude-skill/.
 
 A country often withholds more tax on a dividend than its tax treaty with the investor's home country allows. The difference can be claimed back, but only by asking: on that country's form, with proof, before a deadline. This skill holds the rules per pair of countries, taken from Taxodian's research at the official pages.
 
