@@ -35,7 +35,7 @@ Refund through the bank or custodian; requires custodian confirmation. Service p
 ### Direct refund claim to the Centro Operativo di Pescara
 
 Refund claim at the tax office; available. The beneficial owner files the standard model (Provvedimento 10-07-2013) or a simple istanza with the Centro Operativo di Pescara within 48 months of the levy: residence attestation by the Belgian tax office (FPS Finance), PE/treaty-condition declarations, and documentation proving the actual levy. The forms' own instructions give the address: via Rio Sparto 21, 65129 Pescara.
-- How: Postal filing to the Centro Operativo di Pescara (address to be resolved)
+- How: By post to the Centro Operativo di Pescara, via Rio Sparto 21, 65129 Pescara
 - How long it takes: Notoriously slow — frequently many years (secondary; no official SLA).
 
 ## Steps

@@ -27,7 +27,8 @@ CENT = Decimal("0.01")
 
 def last_day(rule: dict, paid: date) -> date:
     if rule["from"] == "end of payment year":
-        return date(paid.year + rule["years"], 12, 31)
+        month, day = map(int, rule.get("last_day", "12-31").split("-"))
+        return date(paid.year + rule["years"], month, day)
     try:
         return paid.replace(year=paid.year + rule["years"])
     except ValueError:  # 29 February

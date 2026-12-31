@@ -6,7 +6,7 @@ Checked against official pages on 2026-12-20. Not yet read by a second person: c
 
 - Normal withholding rate: 27.5%
 - Austria may keep: 15% of the gross dividend
-- Last day to file: 31 December of year 5 after the year of payment. Five years from the end of the calendar year of the dividend (§ 240 Abs 3 BAO practice; dividend 2026 → file by 31-12-2031).
+- Last day to file: 31 December of year 5 after the year of payment. Five years from the end of the calendar year of the dividend (§ 240(4) BAO; dividend 2026 → file by 31-12-2031).
 - Usual route: Refund claim at the tax office
 - What is usually reclaimable: 12.5 percentage points (27.5% KESt vs 15% treaty cap).
 - Minimum amount: No official de minimis — compare the claim with what the papers cost.
@@ -26,7 +26,7 @@ Quick refund through the bank; not available. No quick-refund mechanism exists i
 
 ### Refund assembled by a custodian / service provider
 
-Refund through the bank or custodian; requires custodian confirmation. Service providers run the same Vorausmeldung + ZS-RD-DIAG flow as representatives — reflective of the underlying direct procedure. Clearstream offers it to its client banks for treaty residents: the same pre-notified ZS-RD-DIAG form naming Clearstream as representative, an original credit advice and, when someone else completes the form, the owner's power of attorney. The first claim yields a personal number (ABZ-Nummer) that later claims must quote.
+Refund through the bank or custodian; requires custodian confirmation. Service providers run the same Vorausmeldung + ZS-RD-DIAG flow, acting as the claimant's representative — reflective of the underlying direct procedure. Clearstream offers it to its client banks for treaty residents: the same pre-notified ZS-RD-DIAG form naming Clearstream as representative, an original credit advice and, when someone else completes the form, the owner's power of attorney. The first claim yields a personal number (ABZ-Nummer) that later claims must quote.
 - Practical deadline: Clearstream needs the documents two months before the five-year statutory deadline; no claim before the end of the withholding year.
 - How long it takes: About four months from receipt by the Austrian tax authority (Clearstream's estimate).
 
@@ -108,6 +108,7 @@ Say these to the user where they matter; do not fill the gap with a guess.
 
 ## Sources
 
+- Bundesabgabenordnung § 240 (version in force since 1 January 2023, last amended by BGBl. I Nr. 108/2022), Rechtsinformationssystem des Bundes (RIS): https://www.ris.bka.gv.at/eli/bgbl/1961/194/P240/NOR40246319 (read 2026-12-27)
 - Information zur Einbehaltung und Rückerstattung der KESt auf Dividenden von börsenotierten AGs an beschränkt Steuerpflichtige, BMF (Austrian Ministry of Finance): https://www.bmf.gv.at/dam/jcr:fd6220cb-925f-4edd-9458-38552ee19fea/Information%20zur%20Einbehaltung%20und%20R%C3%BCckerstattung%20der%20KESt%20auf%20Dividenden.pdf (read 2026-08-06)
 - BMF Formularservice — Antrag auf Rückzahlung/Erstattung der KESt auf Dividenden (ZS-RD-DIAG web application), BMF Formularservice: https://www.formularservice.gv.at/site/fsrv/user/formular.aspx?pid=09e05dcbe1f84f51afb7b482d272accb&pn=B9d218f001088468a9727ec6fffd85b1b (read 2026-08-06)
 - AT-DE treaty (Berlin, 24 August 2000; protocols of 29 December 2010 and 21 August 2023), official publication of the treaty: https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Internationales_Steuerrecht/Staatenbezogene_Informationen/Laender_A_Z/Oesterreich/2024-11-28-Oesterreich-Abkommen-DBA-Bekanntmachung.pdf?__blob=publicationFile&v=2 (read 2026-12-19)

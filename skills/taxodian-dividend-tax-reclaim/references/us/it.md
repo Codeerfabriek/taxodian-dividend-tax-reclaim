@@ -39,7 +39,7 @@ Refund through the bank or custodian; requires custodian confirmation. Service p
 ### Direct refund claim to the Centro Operativo di Pescara
 
 Refund claim at the tax office; available. The beneficial owner files Form A (Provvedimento 10-07-2013) or a simple istanza with the Centro Operativo di Pescara within 48 months of the levy, in two copies (one for Pescara, one for the claimant): Form 6166 attached as the residence attestation, PE/treaty-condition declarations, and documentation proving the actual levy. The forms' own instructions give the address: via Rio Sparto 21, 65129 Pescara, with a fax number and the e-mail address cop.pescara.rimborsinonresidenti@agenziaentrate.it; whether a claim sent by e-mail alone is validly filed is not said.
-- How: Postal filing to the Centro Operativo di Pescara (address to be resolved)
+- How: By post to the Centro Operativo di Pescara, via Rio Sparto 21, 65129 Pescara
 - How long it takes: Notoriously slow — frequently many years (secondary; no official SLA).
 
 ## Steps

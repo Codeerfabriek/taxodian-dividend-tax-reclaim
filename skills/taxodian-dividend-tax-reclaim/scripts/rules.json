@@ -76,6 +76,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-08-06",
    "second_reader": true
@@ -208,6 +209,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-20",
    "second_reader": false
@@ -340,6 +342,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-20",
    "second_reader": false
@@ -482,6 +485,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-22",
    "second_reader": false
@@ -604,6 +608,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-27",
    "second_reader": false
@@ -750,6 +755,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-27",
    "second_reader": false
@@ -882,6 +888,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-27",
    "second_reader": false
@@ -1004,6 +1011,7 @@
    "highest": "0.250000",
    "years": 2,
    "from": "end of payment year",
+   "last_day": "12-30",
    "route": "custodian_refund",
    "read": "2026-12-27",
    "second_reader": false

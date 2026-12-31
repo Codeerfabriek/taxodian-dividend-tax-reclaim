@@ -6,7 +6,7 @@ Checked against official pages on 2026-08-06. Compare the steps with the tax off
 
 - Normal withholding rate: 12.8%
 - France may keep: 12.8% of the gross dividend
-- Last day to file: 31 December of year 2 after the year of payment. Before 31 December of the second year following the payment of the withholding to the French Treasury (BOFIP §120) — e.g. Withholding remitted 2026 → file by 31-12-2028. The basis is the Treasury-remittance date.
+- Last day to file: 30 December of year 2 after the year of payment. 30 December of the second year following the payment of the withholding to the French Treasury: BOFIP §120 wants the claim made before 31 December — e.g. Withholding remitted 2026 → file by 30-12-2028. The notice to Form 5000 says by 31 December, and that the claim must have arrived by then; the earlier day is used here. The basis is the Treasury-remittance date.
 - Usual route: Refund through the bank or custodian
 - What is usually reclaimable: When 12.8% was correctly applied at source: nothing to reclaim. Excess arises only when an undocumented chain withheld more (commonly 25%): then withheld − 12.8% of gross.
 - Minimum amount: No official de minimis; institution/chain fees make small claims uneconomic (from secondary sources).
@@ -43,15 +43,15 @@ Refund claim at the tax office; requires tax authority confirmation. BOFIP frame
 1. **Identify the dividend and the French security** (claimant). Check that the ISIN begins with FR; CRITICALLY: compare the applied rate against 12.8% — when 12.8% was correctly applied at source there is NOTHING to reclaim; excess arises only when a higher (undocumented-chain) rate was withheld.
 2. **Compute the reclaimable excess (baseline 12.8%)** (claimant). Reclaimable = withheld − (gross × 12.8%). Example: EUR 1,000 gross withheld at 25% → 250 − 128 = EUR 122 reclaimable; residual EUR 128 → Dutch box 3.
 3. **Choose the route** (claimant). Before payment: relief at source (certified 5000 lodged in time). After payment: the normal procedure THROUGH the paying institution. Where the institution refuses to cooperate — the direct route needs tax-authority confirmation first.
-4. **Prepare Forms 5000 + 5001** (claimant). Fill in 5000 (identity, treaty country, both duplicate copies) and 5001 columns 1-7 (company/ISIN, payment date, shares, per-share, total); columns 8-11 stay empty for the paying institution.
-5. **Belastingdienst certifies box IV of Form 5000** (tax office of the home country). The claimant sends the 5000 set to their Belastingdienst office; the authority certifies residence in box IV (declaration of the foreign tax authority) and returns the copies.
-6. **Paying institution completes 5001 columns 8-11 and refunds** (custodian, through the broker). Forward the certified set through the custody chain to the établissement payeur, which completes columns 8-11 (tax withheld, treaty tax, reclaim), repays the excess and settles with the DGFiP via declaration 2777. Deadline: File before 31 December of the second year after the Treasury remittance.
+4. **Prepare Forms 5000 + 5001** (claimant). Fill in 5000 (identity, treaty country, on all three copies: two in English, one in French) and 5001 columns 1-7 (company/ISIN, payment date, shares, per-share, total); columns 8-11 stay empty for the paying institution.
+5. **Belastingdienst certifies box IV of Form 5000** (tax office of the home country). The claimant sends the three copies to their Belastingdienst office; the authority certifies residence in box IV (declaration of the foreign tax authority), keeps one of the English copies and returns the other two. The claimant keeps one and passes the French copy on.
+6. **Paying institution completes 5001 columns 8-11 and refunds** (custodian, through the broker). Forward the French copy of the certified set through the custody chain to the établissement payeur, which completes columns 8-11 (tax withheld, treaty tax, reclaim), repays the excess and settles with the DGFiP via declaration 2777. Deadline: File by 30 December of the second year after the Treasury remittance: the claim has to be in before 31 December.
 7. **Receive and check the refund** (claimant). Match refund to the claim; Compare amounts and any chain fees. Form 5000 box VIII carries IBAN/SWIFT for direct authority repayment where that variant applies.
 8. **The residual 12.8%: the Dutch return** (claimant). Informational: generally creditable in the Dutch return (box 3).
 
 ## Forms
 
-- **5000-EN (cerfa 12816)**, Affidavit of residence (DGFiP): https://www.impots.gouv.fr/sites/default/files/formulaires/5000-sd/2023/5000-sd_2268.pdf. Per claimant per claim; duplicate copies built into the form. original needed.
+- **5000-EN (cerfa 12816)**, Affidavit of residence (DGFiP): https://www.impots.gouv.fr/sites/default/files/formulaires/5000-sd/2023/5000-sd_2268.pdf. Per claimant per claim; three copies, two in English and one in French. original needed.
 - **5001-EN (cerfa 12816)**, Calculation of withholding tax on dividends — attachment to 5000 (DGFiP): https://www.impots.gouv.fr/sites/default/files/formulaires/5001-sd/2023/5001-sd_4046.pdf. Per claim; the schedule bundles multiple dividends of the same recipient. original needed.
 
 ## Documents
@@ -64,7 +64,7 @@ Refund claim at the tax office; requires tax authority confirmation. BOFIP frame
 
 Certification ON Form 5000 box IV by the Belastingdienst: that is the rule. Where the home tax office issues a paper or electronic certificate of residence instead, box IV may be left empty (notice to form 5000, 2023 edition).
 
-- Complete and sign Form 5000 (duplicate copies)
+- Complete and sign Forms 5000 and 5001 (three copies)
 - Send to the claimant's Belastingdienst office for box IV certification
 - Return the certified set for lodging with the paying institution
 
@@ -79,7 +79,7 @@ Per claim; for relief at source the certificate must be lodged before payment
 
 - Établissement payeur (French paying institution): Lodging of the certified 5000 + 5001 set; the institution refunds and settles via decl. 2777. (read 2026-08-06)
 
-Order of the papers: Certified Form 5000 (both copies); Form 5001 with columns 1-7 completed; Dividend/custody statements supporting the schedule; Authorisation (when the institution files by agreement).
+Order of the papers: Certified Form 5000 (the French copy); Form 5001 with columns 1-7 completed; Dividend/custody statements supporting the schedule; Authorisation (when the institution files by agreement).
 
 ## After filing
 

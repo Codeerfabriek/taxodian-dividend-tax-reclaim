@@ -11,7 +11,7 @@ Reclaimable = tax withheld - gross dividend x the rate the source country may ke
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/nl/be.md` |
 | Denmark (DK) | 27% | 15% | 31 December, 3 years after the payment year | `references/nl/dk.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/nl/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/nl/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/nl/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 4 years after the payment year | `references/nl/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/nl/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/nl/it.md` |
@@ -29,7 +29,7 @@ Reclaimable = tax withheld - gross dividend x the rate the source country may ke
 | Austria (AT) | 27.5% | 15% | 31 December, 5 years after the payment year | `references/be/at.md` |
 | Denmark (DK) | 27% | 15% | 5 years from the payment date | `references/be/dk.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/be/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/be/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/be/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 4 years after the payment year | `references/be/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/be/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/be/it.md` |
@@ -48,7 +48,7 @@ Reclaimable = tax withheld - gross dividend x the rate the source country may ke
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/de/be.md` |
 | Denmark (DK) | 27% | 15% | 31 December, 4 years after the payment year | `references/de/dk.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/de/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/de/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/de/fr.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/de/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/de/it.md` |
 | Japan (JP) | 15.315% | 15% | 5 years from the payment date | `references/de/jp.md` |
@@ -66,7 +66,7 @@ Reclaimable = tax withheld - gross dividend x the rate the source country may ke
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/us/be.md` |
 | Denmark (DK) | 27% | 15% | 5 years from the payment date | `references/us/dk.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/us/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/us/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/us/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 4 years after the payment year | `references/us/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/us/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/us/it.md` |
@@ -84,7 +84,7 @@ Reclaimable = tax withheld - gross dividend x the rate the source country may ke
 | Austria (AT) | 27.5% | 15% | 31 December, 5 years after the payment year | `references/dk/at.md` |
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/dk/be.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/dk/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/dk/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/dk/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 4 years after the payment year | `references/dk/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/dk/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/dk/it.md` |
@@ -104,7 +104,7 @@ No tax treaty: Spain (ES). Denmark ended the treaty of 3 July 1972 with Spain wi
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/no/be.md` |
 | Denmark (DK) | 27% | 15% | 5 years from the payment date | `references/no/dk.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/no/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/no/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/no/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 4 years after the payment year | `references/no/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/no/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/no/it.md` |
@@ -122,7 +122,7 @@ No tax treaty: Spain (ES). Denmark ended the treaty of 3 July 1972 with Spain wi
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/se/be.md` |
 | Denmark (DK) | 27% | 15% | 5 years from the payment date | `references/se/dk.md` |
 | Finland (FI) | 30% | 15% | 31 December, 3 years after the payment year | `references/se/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/se/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/se/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 4 years after the payment year | `references/se/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/se/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/se/it.md` |
@@ -140,7 +140,7 @@ No tax treaty: Spain (ES). Denmark ended the treaty of 3 July 1972 with Spain wi
 | Belgium (BE) | 30% | 15% | 31 December, 4 years after the payment year | `references/ch/be.md` |
 | Denmark (DK) | 27% | 15% | 31 December, 3 years after the payment year | `references/ch/dk.md` |
 | Finland (FI) | 30% | 10% | 31 December, 3 years after the payment year | `references/ch/fi.md` |
-| France (FR) | 12.8% | 12.8% | 31 December, 2 years after the payment year | `references/ch/fr.md` |
+| France (FR) | 12.8% | 12.8% | 30 December, 2 years after the payment year | `references/ch/fr.md` |
 | Germany (DE) | 26.375% | 15% | 31 December, 3 years after the payment year | `references/ch/de.md` |
 | Ireland (IE) | 25% | 0% | 31 December, 4 years after the payment year | `references/ch/ie.md` |
 | Italy (IT) | 26% | 15% | 4 years from the payment date | `references/ch/it.md` |

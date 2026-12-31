@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "taxodian-dividend-tax-reclaim",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "General information for private investors in the Netherlands, Belgium, Germany, Denmark, Norway, Sweden, Switzerland and the United States on reclaiming foreign withholding tax on dividends from 14 countries: how much, by when, with which form and proof.",
   "author": { "name": "Taxodian (Legal Reaction B.V.)", "email": "info@taxodian.com", "url": "https://www.taxodian.com" },
   "homepage": "https://www.taxodian.com/en/claude-skill/",
